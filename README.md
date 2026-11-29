@@ -1,12 +1,29 @@
 # RS Visual Director 2.9.0
 
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7556700"><img src="https://raw.githubusercontent.com/RealitySucksRP/rs-visualdirector/main/docs/screenshots/preview-1.webp" alt="RS Visual Director cover preview" width="900"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RealitySucksRP/rs-visualdirector/releases/latest/download/rs-visualdirector.zip"><img src="https://img.shields.io/badge/DOWNLOAD-ZIP-238636?style=for-the-badge" alt="Download RS Visual Director ZIP from GitHub"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7556700"><img src="https://img.shields.io/badge/GET%20RS%20VISUAL%20DIRECTOR-TEBEX-e86621?style=for-the-badge" alt="Get RS Visual Director on Tebex"></a>
+  <a href="https://youtu.be/XIIvBh1-D0s"><img src="https://img.shields.io/badge/WATCH-VIDEO%20PREVIEW-a82424?style=for-the-badge" alt="Watch the RS Visual Director video preview"></a>
+</p>
+
+<p align="center">
+  <a href="https://reality-sucks-rp-webstore.tebex.io/category/free-scripts"><img src="https://img.shields.io/badge/FREE-SCRIPTS-238636?style=flat-square" alt="Browse free scripts"></a>
+  <a href="https://realitysucksrp.github.io/"><img src="https://img.shields.io/badge/RS-WEBSITE-202830?style=flat-square" alt="RealitySucksRP website"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/"><img src="https://img.shields.io/badge/TEBEX-STORE-b55418?style=flat-square" alt="RealitySucksRP Tebex store"></a>
+  <a href="https://discord.gg/e9V3rPHySx"><img src="https://img.shields.io/badge/JOIN-DISCORD-5865F2?style=flat-square" alt="Join the RealitySucksRP Discord"></a>
+  <a href="https://www.youtube.com/@RealitySucksRP"><img src="https://img.shields.io/badge/RS-YOUTUBE-a82424?style=flat-square" alt="RealitySucksRP YouTube channel"></a>
+  <a href="https://github.com/RealitySucksRP/rs-visualdirector"><img src="https://img.shields.io/badge/VIEW-GITHUB-30363d?style=flat-square" alt="RS Visual Director GitHub repository"></a>
+</p>
+
 Direct the atmosphere from a movable phone or widescreen Director Studio. Choose from 12 moods, preview a look locally, capture real gameplay galleries, and save private Live Moments with their look and intensity. Global sync is an explicit action.
 
-[Download original ZIP](https://github.com/RealitySucksRP/rs-visualdirector/releases/latest/download/rs-visualdirector.zip) | [Free Tebex listing](https://reality-sucks-rp-webstore.tebex.io/package/7556700) | [GitHub source](https://github.com/RealitySucksRP/rs-visualdirector) | [Website](https://realitysucksrp.github.io/) | [Tebex Store](https://reality-sucks-rp-webstore.tebex.io/) | [Discord](https://discord.gg/e9V3rPHySx) | [YouTube](https://www.youtube.com/@RealitySucksRP) | [Free scripts](https://reality-sucks-rp-webstore.tebex.io/category/free-scripts)
 
 > **Supplied test build:** `Config.RequireAce = false` allows every player to change the server-wide look. Set it to `true` and grant `rs-visualdirector.admin` before using this package on a public server. The original ZIP and source settings are preserved.
 
-<img src="docs/screenshots/preview-1.webp" width="900" alt="RS Visual Director — Listing artwork">
 
 *Listing artwork; included previews are not evidence of a live FiveM test.*
 
