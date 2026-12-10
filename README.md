@@ -1,7 +1,7 @@
 # RS Visual Director 2.9.0
 
 <p align="center">
-  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7556700"><img src="https://raw.githubusercontent.com/RealitySucksRP/rs-visualdirector/main/docs/screenshots/preview-1.webp" alt="RS Visual Director cover preview" width="900"></a>
+  <a href="https://reality-sucks-rp-webstore.tebex.io/package/7556700"><img src="docs/images/rs-release-cover.webp" alt="RS Visual Director cover preview" width="900"></a>
 </p>
 
 <p align="center">
